@@ -11,7 +11,7 @@ https://openai.com/cs-CZ/form/codex-for-oss/
 Repository URL:
 
 ```text
-https://github.com/YOUR_GITHUB_USERNAME/yuanjiexian-zero-carbon-toolkit
+https://github.com/gelibing8-rgb/yuanjiexian-zero-carbon-toolkit
 ```
 
 ## Role
@@ -43,8 +43,7 @@ The project is built from a real local workflow used for Chinese industrial park
 
 ## Notes Before Submitting
 
-1. Replace `YOUR_GITHUB_USERNAME` with the real GitHub username.
-2. Confirm the GitHub profile is public.
-3. Confirm the repository is public.
-4. Get the OpenAI organization ID from the linked Platform page.
-5. Do not claim stars, downloads, or users until they exist.
+1. Confirm the GitHub profile is public.
+2. Confirm the repository is public.
+3. Get the OpenAI organization ID from the linked Platform page.
+4. Do not claim stars, downloads, or users until they exist.
