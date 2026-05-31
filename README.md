@@ -34,6 +34,7 @@ git clone https://github.com/gelibing8-rgb/yuanjiexian-zero-carbon-toolkit.git
 cd yuanjiexian-zero-carbon-toolkit
 python3 -m venv .venv
 source .venv/bin/activate
+python -m pip install --upgrade pip
 pip install -e ".[dev]"
 ```
 
